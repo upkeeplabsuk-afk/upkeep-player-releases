@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" alt="Upkeep Player: television, your way" width="720">
+  <img src="assets/banner.png" alt="Upkeep Player" width="100%">
 </p>
 
 # Upkeep Player downloads
